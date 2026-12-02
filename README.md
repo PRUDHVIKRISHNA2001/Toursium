@@ -5,7 +5,7 @@ Automated end-to-end tests for the Tourism web application using [Playwright](ht
 ## Prerequisites
 
 - Node.js 20+ (LTS)
-- Tourism web application running locally (default `http://localhost:5173`) or accessible via `BASE_URL`
+- Tourism web application running locally (default `http://localhost:5174`) or accessible via `BASE_URL`
 
 ## Local Setup & Execution
 
